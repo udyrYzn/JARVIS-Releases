@@ -1,2 +1,79 @@
-# JARVIS-Releases
-Official releases for JARVIS
+# 🤖 JARVIS — Resmî Sürümler
+
+JARVIS'in derlenmiş Windows sürümleri bu depoda yayınlanır. Kaynak kod kapalıdır; burada yalnızca `JARVIS_Setup.exe` ve sürüm bilgileri bulunur.
+
+- **Güncel sürüm:** `v1.3.0` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
+- **Yayın tarihi:** 25 Aralık 2026
+- **Geliştirici:** Yazn (udyrYzn Industries)
+
+---
+
+## ⬇️ İndirme
+
+En son sürümü Releases sayfasından indirin:
+
+**https://github.com/udyrYzn/JARVIS-Releases/releases/latest**
+
+Tek dosya: `JARVIS_Setup.exe`
+
+---
+
+## 🛠️ Kurulum
+
+1. `JARVIS_Setup.exe` dosyasını indirin.
+2. Açık bir JARVIS varsa çıkış yapın.
+3. `JARVIS_Setup.exe` dosyasını çalıştırın ve adımları izleyin.
+4. Kurulum bitince **Hemen Başlat** düğmesine basın.
+
+Kurulum sihirbazından API anahtarlarınızı (Gemini, NVIDIA NIM, Spotify, Google Home) doğrudan girebilirsiniz. Anahtarlar `%APPDATA%\JARVIS\api_keys.json` içinde saklanır.
+
+---
+
+## 🔄 Uygulama İçi Güncelleme
+
+- HUD'un sağ üstünde yeni sürüm bildirimi görünür.
+- Bildirime tıklayınca JARVIS tarzı pencere açılır ve yayın notları okunur.
+- Pencereyi en alta kaydırınca **GÜNCELLE VE YENİDEN BAŞLAT** düğmesi çıkar.
+- Güncelleme indirilir, SHA-256 ile doğrulanır, sessizce kurulur ve JARVIS kendini yeniden başlatır.
+
+> Not: `v1.2.5` ve öncesi kurucularda sessiz güncelleme yoktur. `v1.3.0` sürümüne bir kez elle geçmek gerekir; sonraki sürümler uygulama içinden kurulur.
+
+---
+
+## 📦 v1.3.0 Dosya Bilgileri
+
+| Bilgi | Değer |
+| --- | --- |
+| Dosya | `JARVIS_Setup.exe` |
+| SHA-256 | `4ad916a079b32dfed18f502df87938d1adeaadf21eddaf1fcafcdf7cde710250` |
+| Boyut | `277914680` byte |
+| Sürüm | `1.3.0` |
+
+---
+
+## 📄 Depodaki Dosyalar
+
+| Dosya | Açıklama |
+| --- | --- |
+| `version.json` | Güncel sürüm, kod adı, tarih, SHA-256 ve boyut. JARVIS güncelleme kontrolünde bunu okur. |
+| `changelog.txt` | Tüm sürümlerin güncelleme notları (en yeni en üstte). |
+| `README.md` | Bu dosya. |
+
+---
+
+## 💻 Sistem Gereksinimleri
+
+- Windows 10 / 11 (64-bit)
+- İnternet bağlantısı
+- Mikrofon, isteğe bağlı web kamerası
+- Gemini Live API anahtarı (ücretsiz alınabilir) ve isteğe bağlı NVIDIA NIM anahtarı
+
+---
+
+## 📜 Lisans
+
+- JARVIS kaynak kodu kapalıdır ve dağıtılmaz.
+- `ultron/` klasöründeki OpenUltron dosyaları Apache-2.0 lisansıyla kullanılır; lisans metni `ultron/LICENSE`, kaynak notu `ultron/NOTICE` içindedir.
+- Bu depodaki dosyalar yalnızca JARVIS'i kurmak için dağıtılır.
+
+© 2026 udyrYzn Industries
