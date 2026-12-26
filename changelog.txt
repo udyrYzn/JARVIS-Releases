@@ -1,3 +1,11 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.0]
+Efendim, bu güncellemede Mark-XXX çekirdeğine Pilot Mode, Vision Mode ve uygulama içi sessiz güncelleme eklendi:
+- Pilot Mode: JARVIS ekranı okuyup tıklama, yazma, kaydırma ve uygulama açma adımlarını kendisi uygular; Esc'ye iki kez basmak veya fareyi oynatmak durdurur. Riskli işlemler önce onay ister, şifre alanına yazmaz.
+- Vision Mode: Web kamerası HUD'da canlı vizör olarak açılır; el hareketleriyle konuşma durdurulur veya soru sorulur. Video kaydedilmez.
+- Yeni araçlar: pilot_mode, pilot_drive, pilot_stop, vision_mode, vision_look, startup_apps, set_startup_app, calendar_events, add_calendar_event. HUD'a Araçlar paneli eklendi.
+- Uygulama içi güncelleme: Sağ üstteki bildirime tıklayınca JARVIS tarzı pencere açılır, yayın notları okunur, en alta kaydırınca Güncelle butonu çıkar. Güncelleme indirilir, SHA-256 ile doğrulanır, sessizce kurulur ve JARVIS yeniden başlar.
+- Güvenlik: Tarayıcıda riskli tıklamada onay, hafızaya şifre/anahtar yazma reddi. Sabah özetine günün takvimi eklendi. WhatsApp mesajları Velo üzerinden gönderilir.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.2.6]
 Efendim, bu güncellemede Mark-XXX yapay zeka çekirdeği ve otonom sistem kabiliyetleri en üst düzeye çıkarılmıştır:
 - NVIDIA NIM bağlantı motoru güncellendi; aktif ve yüksek hızlı Llama 3.2 Vision modellerine geçiş yapılarak otomatik model yedekleme zinciri (fallback) devreye alındı.
