@@ -2,8 +2,8 @@
 
 JARVIS'in derlenmiş Windows sürümleri bu depoda yayınlanır. Kaynak kod kapalıdır; burada yalnızca `JARVIS_Setup.exe` ve sürüm bilgileri bulunur.
 
-- **Güncel sürüm:** `v1.3.0` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
-- **Yayın tarihi:** 25 Aralık 2026
+- **Güncel sürüm:** `v1.3.1` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
+- **Yayın tarihi:** 27 Aralık 2026
 - **Geliştirici:** Yazn (udyrYzn Industries)
 
 ---
@@ -40,14 +40,14 @@ Kurulum sihirbazından API anahtarlarınızı (Gemini, NVIDIA NIM, Spotify, Goog
 
 ---
 
-## 📦 v1.3.0 Dosya Bilgileri
+## 📦 v1.3.1 Dosya Bilgileri
 
 | Bilgi | Değer |
 | --- | --- |
 | Dosya | `JARVIS_Setup.exe` |
-| SHA-256 | `4ad916a079b32dfed18f502df87938d1adeaadf21eddaf1fcafcdf7cde710250` |
-| Boyut | `277914680` byte |
-| Sürüm | `1.3.0` |
+| SHA-256 | `42c9731b2fb97ef6466739c215dc67d46933fc14e3eb77b19192524e2bb83c83` |
+| Boyut | `312926917` byte |
+| Sürüm | `1.3.1` |
 
 ---
 

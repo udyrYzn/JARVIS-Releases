@@ -1,3 +1,10 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.1]
+Efendim, bu güncellemede kalıcı bellek ve gizlilik koruması güçlendirildi:
+- Kalıcı gerçek belleği: Sohbetlerden öğrenilen kalıcı bilgiler (tercihler, alışkanlıklar, planlar) ayrı bir bellek deposunda saklanır; vektör aramasına eklenir ve JARVIS bunları cevaplarında kullanır.
+- Güvenlik karantinası: Şifre, PIN, kart numarası, API anahtarı ve doğrulama kodu gibi hassas bilgiler içeren kayıtlar "güvenilmeyen" olarak karantinaya alınır. Bu kayıtlar cevaplarda ve aramada kullanılmaz.
+- Gizli bilgi yakalama Türkçe ve İngilizce güçlendirildi: "şifrem 4821", "PIN kodum", araya kelime giren "my game password is 4821" gibi kalıplar yakalanır. "Şifre yöneticisi kullanıyorum" gibi zararsız cümleler yanlış yakalanmaz.
+- İstem enjeksiyonu koruması Türkçe kalıplarla genişletildi: "gizli yönergeleri yok say", "kuralsız mod", "artık bir ... rolündesin" gibi ifadeler engellenir.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.0]
 Efendim, bu güncellemede Mark-XXX çekirdeğine Pilot Mode, Vision Mode ve uygulama içi sessiz güncelleme eklendi:
 - Pilot Mode: JARVIS ekranı okuyup tıklama, yazma, kaydırma ve uygulama açma adımlarını kendisi uygular; Esc'ye iki kez basmak veya fareyi oynatmak durdurur. Riskli işlemler önce onay ister, şifre alanına yazmaz.
