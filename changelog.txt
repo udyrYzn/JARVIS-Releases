@@ -1,3 +1,17 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.5]
+Efendim, bu güncellemede JARVIS'in web arayüzü tamamen kaldırıldı; artık kendi penceresi olan yerel bir masaüstü uygulaması var:
+- Web arayüzü artık yok: Tarayıcı açılmıyor, 8000 portu ve sunucu çalışmıyor. JARVIS'i çalıştırınca kendi penceresi (J.A.R.V.I.S // HUD) açılır.
+- Nedir bu? Tarayıcıdan açılan bir sayfa değil, Ultron gibi kendi penceresi olan bir Windows uygulaması. Görünüm ve tüm özellikler aynı kaldı.
+- Kopmayan bağlantı: Mesajlar uygulamanın içinde iletilir; "yeniden bağlanıyor" yazısı, ping ve bağlantı kopması yok. Ses ve durum bilgisi anında akar.
+- Pencere: X'e basınca JARVIS kapanmaz, sistem tepsisine gizlenir ve dinlemeye devam eder. Tepsideki "Open JARVIS" veya "kendini aç" komutu pencereyi geri getirir. Boyut ve konum hatırlanır.
+- Tek kopya: JARVIS ikinci kez açılırsa mevcut pencere öne gelir.
+- Kamera: Vision Mode kamerası pencerenin içinde açılır, izin sorusu çıkmaz.
+- İnternetsiz görünüm: Yazı tipleri uygulamanın içinde; internet olmasa da arayüz bozulmaz.
+- Güvenlik: Aynı ağdaki başka cihazların HUD'a bağlanmasına izin veren açık port kalktı. Dış bağlantılar yalnız http/https adresleri için varsayılan tarayıcıda açılır.
+- Kurulum: WebView2 Runtime eksikse sihirbaz resmi kurucuyu indirip kurar.
+- Neden 1.3.0'dan geçmeli? Tarayıcıya bağımlılık bitti; açık port yok, daha güvenli ve daha akıcı. 1.3.1'deki kalıcı bellek ve gizlilik koruması da bu sürümde vardır.
+- Not: 1.3.0 ve 1.3.1 kullananlar uygulama içi güncelleme ile ya da kurucuyu indirip kurarak bu sürüme geçebilir.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.1]
 Efendim, bu güncellemede kalıcı bellek ve gizlilik koruması güçlendirildi:
 - Kalıcı gerçek belleği: Sohbetlerden öğrenilen kalıcı bilgiler (tercihler, alışkanlıklar, planlar) ayrı bir bellek deposunda saklanır; vektör aramasına eklenir ve JARVIS bunları cevaplarında kullanır.
@@ -6,12 +20,16 @@ Efendim, bu güncellemede kalıcı bellek ve gizlilik koruması güçlendirildi:
 - İstem enjeksiyonu koruması Türkçe kalıplarla genişletildi: "gizli yönergeleri yok say", "kuralsız mod", "artık bir ... rolündesin" gibi ifadeler engellenir.
 
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.0]
-Efendim, bu güncellemede Mark-XXX çekirdeğine Pilot Mode, Vision Mode ve uygulama içi sessiz güncelleme eklendi:
-- Pilot Mode: JARVIS ekranı okuyup tıklama, yazma, kaydırma ve uygulama açma adımlarını kendisi uygular; Esc'ye iki kez basmak veya fareyi oynatmak durdurur. Riskli işlemler önce onay ister, şifre alanına yazmaz.
-- Vision Mode: Web kamerası HUD'da canlı vizör olarak açılır; el hareketleriyle konuşma durdurulur veya soru sorulur. Video kaydedilmez.
-- Yeni araçlar: pilot_mode, pilot_drive, pilot_stop, vision_mode, vision_look, startup_apps, set_startup_app, calendar_events, add_calendar_event. HUD'a Araçlar paneli eklendi.
-- Uygulama içi güncelleme: Sağ üstteki bildirime tıklayınca JARVIS tarzı pencere açılır, yayın notları okunur, en alta kaydırınca Güncelle butonu çıkar. Güncelleme indirilir, SHA-256 ile doğrulanır, sessizce kurulur ve JARVIS yeniden başlar.
-- Güvenlik: Tarayıcıda riskli tıklamada onay, hafızaya şifre/anahtar yazma reddi. Sabah özetine günün takvimi eklendi. WhatsApp mesajları Velo üzerinden gönderilir.
+Efendim, bu güncellemede OpenUltron'un en güçlü iki yeteneği JARVIS'e eklendi. Mevcut Gemini Live sesi, HUD ve ajan sistemi aynen korundu:
+- Pilot Mode: JARVIS artık bilgisayarınızı sizin için kullanabiliyor. Ekrandaki kontrolleri UI Automation ile okur; satır satır komutla tıklar, yazar, uygulama ve site açar. AI imleci hedefin üstüne uçar, ekranın üst ortasında PILOT durum kapsülü görünür. Esc'ye iki kez basmak veya fareyi oynatmak anında durdurur; 5 dakika sessizlikte kendiliğinden kapanır. Riskli tıklama/tuş önce "evet" onayı ister, şifre alanına asla yazmaz.
+- Vision Mode: web kamerası HUD'da vizör gibi açılır. "Bu nedir?" dediğinizde o anki kare modele gider (video kaydedilmez). El hareketleri: avuç içi konuşmayı durdurur, işaret parmağı "bu nedir?" sorusunu gönderir. Nesne etiketleri ve parmak uçları çizilir; kamera mini pencereye (PiP) alınabilir, istenirse native mini kamera penceresi açılır.
+- Yeni araçlar: pilot_mode, pilot_drive, pilot_stop, vision_mode, vision_look, startup_apps, set_startup_app, calendar_events, add_calendar_event.
+- HUD: Pilot Mode ve Vision Mode düğmeleri, Pilot durum çizgisi, Araçlar (aç/kapat) paneli, native mini kamera düğmesi.
+- Ek özellikler: tarayıcıda riskli tıklamada onay, hafızaya şifre/kod/kart yazma reddi, takvim listeleme/ekleme + sabah özetinde takvim, başlangıç uygulamaları listeleme/aç-kapat, yazılı komutlarda anlık yanıt (saat/tarih/vision mode/pilot mode).
+- Yeni paketler: uiautomation, httpx, icalendar, recurring-ical-events.
+- Mesajlaşma: WhatsApp mesajları Velo uygulaması (velo-cli) üzerinden gönderilir; kullanıcının WhatsApp kişisi udyrYzn'dir.
+- Hız: ChromaDB artık tembel yükleniyor (açılış ~3 sn kısaldı); bellek motoru arka planda ısıtılıyor; bellek araması 3 dakika önbellekli; sohbet kaydı ve RAG enjeksiyonu alım döngüsünü bloklamıyor; yazılı komut gönderimi arka plan iş parçacığında. Ölçüm: bench/speed_baseline.py.
+- Lisans: OpenUltron'dan alınan dosyalar ultron/ klasöründe; Apache-2.0 lisansı ve NOTICE korunur, arayüzde Ultron markası görünmez.
 
 [SÜRÜM GÜNCELLEME NOTLARI - v1.2.6]
 Efendim, bu güncellemede Mark-XXX yapay zeka çekirdeği ve otonom sistem kabiliyetleri en üst düzeye çıkarılmıştır:

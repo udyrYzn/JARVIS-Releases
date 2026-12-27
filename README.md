@@ -2,7 +2,8 @@
 
 JARVIS'in derlenmiş Windows sürümleri bu depoda yayınlanır. Kaynak kod kapalıdır; burada yalnızca `JARVIS_Setup.exe` ve sürüm bilgileri bulunur.
 
-- **Güncel sürüm:** `v1.3.1` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
+- **Güncel sürüm:** `v1.3.5` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
+- **Ne değişti:** Web arayüzü artık yok. JARVIS tarayıcıda ve 8000 portunda değil, kendi penceresi olan bir masaüstü uygulaması olarak açılır.
 - **Yayın tarihi:** 27 Aralık 2026
 - **Geliştirici:** Yazn (udyrYzn Industries)
 
@@ -23,7 +24,7 @@ Tek dosya: `JARVIS_Setup.exe`
 1. `JARVIS_Setup.exe` dosyasını indirin.
 2. Açık bir JARVIS varsa çıkış yapın.
 3. `JARVIS_Setup.exe` dosyasını çalıştırın ve adımları izleyin.
-4. Kurulum bitince **Hemen Başlat** düğmesine basın.
+4. Kurulum bitince **Hemen Başlat** düğmesine basın. JARVIS kendi penceresinde açılır; tarayıcı açılmaz.
 
 Kurulum sihirbazından API anahtarlarınızı (Gemini, NVIDIA NIM, Spotify, Google Home) doğrudan girebilirsiniz. Anahtarlar `%APPDATA%\JARVIS\api_keys.json` içinde saklanır.
 
