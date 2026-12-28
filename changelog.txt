@@ -1,3 +1,11 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.6]
+Efendim, bu güncellemede kurulum ve ayarlar JARVIS HUD temasıyla yenilendi:
+- Kurulum penceresi baştan yazıldı: Sürüklenebilir koyu başlık çubuğu, TR/EN düğmesi, 5 sekme (Gemini, NVIDIA NIM, Spotify, Google Home, Ayarlar), numaralı adım kartları, kaydırılabilir içerik ve her zaman görünen alt butonlar. Girişler, kayıtlar, kısayollar, otomatik başlatma ve sessiz güncelleme aynı çalışır.
+- Ayar sihirbazı baştan yazıldı: JARVIS içinden açılan yapılandırma penceresi de aynı HUD temasında, TR/EN ve kaydırılabilir.
+- Spotify bağlantısı düzeldi: Hesabı Bağla tarayıcıda güvenle tamamlanır. Süresi dolan oturumda önbellek temizlenir ve giriş otomatik açılır.
+- Kaydırma çubukları tema uyumlu hale getirildi; soldaki uzun Tools listesi kaldırıldı, yerine 4 kareli hızlı butonlar kaldı.
+- Korunanlar: Gemini Live, NVIDIA NIM, Pilot Mode, Vision Mode, protokoller, araç paneli, dosya sürükle-bırak, yüz kilidi, Google Home, ajan görevleri, F7, kalıcı bellek, ayarlar.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.5]
 Efendim, bu güncellemede JARVIS'in web arayüzü tamamen kaldırıldı; artık kendi penceresi olan yerel bir masaüstü uygulaması var:
 - Web arayüzü artık yok: Tarayıcı açılmıyor, 8000 portu ve sunucu çalışmıyor. JARVIS'i çalıştırınca kendi penceresi (J.A.R.V.I.S // HUD) açılır.
