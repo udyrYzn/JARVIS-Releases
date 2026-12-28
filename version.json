@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "codename": "Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)",
   "release_date": "2026-12-28",
-  "setup_url": "https://github.com/udyrYzn/JARVIS-Releases/releases/download/v1.3.6/JARVIS_Setup.exe",
-  "size": 313881256,
-  "sha256": "1683d5ee05b481e7f0e486d442fd98f1db0cfb8e723e70bbab2124563b186d18"
+  "setup_url": "https://github.com/udyrYzn/JARVIS-Releases/releases/download/v1.3.7/JARVIS_Setup.exe",
+  "size": 313970714,
+  "sha256": "057f5824b805c282d049282332e2d8faa09c2942b02b845591f3ec877295c897"
 }
