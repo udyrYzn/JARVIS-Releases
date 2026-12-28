@@ -2,8 +2,8 @@
 
 JARVIS'in derlenmiş Windows sürümleri bu depoda yayınlanır. Kaynak kod kapalıdır; burada yalnızca `JARVIS_Setup.exe` ve sürüm bilgileri bulunur.
 
-- **Güncel sürüm:** `v1.3.8` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
-- **Ne değişti:** Pilot Mode ve JARVIS açılışı hızlandırıldı. Pilot'ta model takılınca 2,5 sn'de yedek hızlı model devreye giriyor, ekran okuma ve eylemler hızlandı, pencere hazır olmadan yazılmıyor. HUD penceresi anında açılıyor; AI SDK ve araç modülleri arka planda yükleniyor.
+- **Güncel sürüm:** `v1.3.8.1` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
+- **Ne değişti:** Dosya/klasör düzenleme düzeltildi; "resim çiz" komutu, sesli yanıtlar ve "indirilenler" tetiklemesi düzeltildi. Klasör düzenleme NVIDIA anahtarı olmadan çalışıyor.
 - **Yayın tarihi:** 28 Aralık 2026
 - **Geliştirici:** Yazn (udyrYzn Industries)
 
@@ -41,14 +41,14 @@ Kurulum sihirbazından API anahtarlarınızı (Gemini, NVIDIA NIM, Spotify, Goog
 
 ---
 
-## 📦 v1.3.8 Dosya Bilgileri
+## 📦 v1.3.8.1 Dosya Bilgileri
 
 | Bilgi | Değer |
 | --- | --- |
 | Dosya | `JARVIS_Setup.exe` |
-| SHA-256 | `6039b713a02109e5b4dc27e80495093340f07d6d6197b40230c3ebb140986ba9` |
-| Boyut | `312927013` byte |
-| Sürüm | `1.3.8` |
+| SHA-256 | `2bf2969a98095daa53a8de2fd029850ffc1334952fa465c5889f9157755749d1` |
+| Boyut | `312940000` byte |
+| Sürüm | `1.3.8.1` |
 
 ---
 
