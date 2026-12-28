@@ -1,3 +1,12 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.8.1]
+Efendim, bu güncellemede dosya düzenleme ve yazılı komutlardaki sessiz hatalar düzeltildi:
+- Klasör/dosya düzenleme düzeltildi: "masaüstünü düzenle", "D diskini kategorilere ayır" gibi komutlar artık doğru klasörü buluyor. Önceden proje içindeki bir "desktop" klasörünü hedefleyebiliyordu. Kısayollar (.lnk, .url), desktop.ini, thumbs.db, gizli/sistem dosyaları ve kod projeleri korunuyor; hariç tutulan klasörlere dokunulmuyor. Kilitli dosya atlanıyor ve raporda gösteriliyor.
+- Düzenleme komutları NVIDIA anahtarı olmadan çalışıyor: "klasörü düzenle", "kategorilere ayır", "grupla", "dokunma/hariç" gibi yazılı komutlar tanınıyor; sonuç sohbete kaydediliyor ve sesli bildiriliyor.
+- Görsel oluşturma düzeltildi: "resim çiz ..." / "görsel oluştur ..." yazılı komutu artık çalışıyor ve hibrit aktarım kapalıyken de görsel üretiyor. Sonuç sohbete yazılıyor, sesli bildiriliyor; hata ayrı bildiriliyor.
+- "İndirilenler" yanlış tetiklemesi bitti: "İndirilenler klasörünü aç" gibi komutlar artık otonom indirme ajanını başlatmıyor.
+- Sesli yanıt düzeltildi: "sesi aç", "ekranı büyüt" gibi kısa komutlar, ekran okuma ve NVIDIA anahtarı uyarısı artık sesli yanıt veriyor ve sohbet geçmişine kaydediliyor.
+- Korunanlar: Gemini Live, NVIDIA NIM, Pilot Mode, Vision Mode, protokoller, araç paneli, dosya sürükle-bırak, yüz kilidi, Google Home, ajan görevleri, F7, kalıcı bellek, ayarlar.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.8]
 Efendim, bu güncellemede Pilot Mode ve JARVIS'in açılışı hızlandırıldı:
 - Pilot Mode hızlandı: Aynı Calculator görevi 6,9 sn'den 4,7 sn'ye indi. Fare hedefe daha çabuk uçuyor, pencere odağı anında algılanıyor, ekran okuma 0,37 sn'den 0,05-0,10 sn'ye indi.
