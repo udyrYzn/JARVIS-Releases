@@ -50,12 +50,6 @@ Kurulum sihirbazından API anahtarlarınızı (Gemini, NVIDIA NIM, Spotify, Goog
 | Boyut | `312927013` byte |
 | Sürüm | `1.3.8` |
 
---- | --- |
-| Dosya | `JARVIS_Setup.exe` |
-| SHA-256 | `057f5824b805c282d049282332e2d8faa09c2942b02b845591f3ec877295c897` |
-| Boyut | `313970714` byte |
-| Sürüm | `1.3.7` |
-
 ---
 
 ## 📄 Depodaki Dosyalar
