@@ -2,9 +2,9 @@
 
 JARVIS'in derlenmiş Windows sürümleri bu depoda yayınlanır. Kaynak kod kapalıdır; burada yalnızca `JARVIS_Setup.exe` ve sürüm bilgileri bulunur.
 
-- **Güncel sürüm:** `v1.3.5` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
-- **Ne değişti:** Web arayüzü artık yok. JARVIS tarayıcıda ve 8000 portunda değil, kendi penceresi olan bir masaüstü uygulaması olarak açılır.
-- **Yayın tarihi:** 27 Aralık 2026
+- **Güncel sürüm:** `v1.3.7` — Mark-XXX (udyrYzn Next-Gen Neural Core & Autonomous Power Engine)
+- **Ne değişti:** "Kendini gizle / tepsiye geç" artık uygulamayı kapatmaz, sistem tepsisine gizler. Güncelleme soruları GitHub'ı canlı kontrol eder ve HUD'da güncelleme penceresi açar. Çift cevap etiketi, ses kesme (barge-in), hızlı tıklama makrosu, klasör açma ve Pilot/Vision otomatik başlatma iyileştirildi.
+- **Yayın tarihi:** 28 Aralık 2026
 - **Geliştirici:** Yazn (udyrYzn Industries)
 
 ---
@@ -41,14 +41,14 @@ Kurulum sihirbazından API anahtarlarınızı (Gemini, NVIDIA NIM, Spotify, Goog
 
 ---
 
-## 📦 v1.3.1 Dosya Bilgileri
+## 📦 v1.3.7 Dosya Bilgileri
 
 | Bilgi | Değer |
 | --- | --- |
 | Dosya | `JARVIS_Setup.exe` |
-| SHA-256 | `42c9731b2fb97ef6466739c215dc67d46933fc14e3eb77b19192524e2bb83c83` |
-| Boyut | `312926917` byte |
-| Sürüm | `1.3.1` |
+| SHA-256 | `057f5824b805c282d049282332e2d8faa09c2942b02b845591f3ec877295c897` |
+| Boyut | `313970714` byte |
+| Sürüm | `1.3.7` |
 
 ---
 
