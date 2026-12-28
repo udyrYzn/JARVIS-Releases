@@ -1,3 +1,14 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.8]
+Efendim, bu güncellemede Pilot Mode ve JARVIS'in açılışı hızlandırıldı:
+- Pilot Mode hızlandı: Aynı Calculator görevi 6,9 sn'den 4,7 sn'ye indi. Fare hedefe daha çabuk uçuyor, pencere odağı anında algılanıyor, ekran okuma 0,37 sn'den 0,05-0,10 sn'ye indi.
+- Pilot modeli takılmıyor: Model yavaş veya hatalı yanıt verirse 2,5 sn sonra yedek hızlı model devreye giriyor, ilk cevap kullanılıyor. Bağlantı paylaşılıyor; yavaş sağlayıcı 20 sn bekletmiyor.
+- Pencere hazır olmadan yazmıyor: Açılan uygulamanın içeriği yüklenmeden tuş gönderilmiyor; yanlış sonuç ve kaybolan tuşlar önlendi.
+- Tek turda bitirme: Sonuç kesinse Pilot aynı cevapta bildiriyor, JARVIS ekranda görünce onaylıyor. Bir model turu tasarruf ediliyor.
+- Pilot önceden hazırlanıyor: JARVIS açıldıktan sonra Pilot katmanı arka planda yükleniyor; ilk komut beklemiyor.
+- Ekstra tur kaldırıldı: Pilot kapalıyken PC komutu doğrudan pilot_drive ile başlıyor.
+- JARVIS daha hızlı açılıyor: HUD penceresi anında görünüyor (başlangıç yüklemesi 7,1 sn'den 0,3-0,9 sn'ye indi). AI SDK ve 24 araç modülü pencere açıldıktan sonra yükleniyor.
+- Korunanlar: Gemini Live, NVIDIA NIM, Pilot Mode, Vision Mode, protokoller, araç paneli, dosya sürükle-bırak, yüz kilidi, Google Home, ajan görevleri, F7, kalıcı bellek, ayarlar.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.7]
 Efendim, bu güncellemede JARVIS'in günlük kullanımı ve ses deneyimi iyileştirildi:
 - Tepsiye gizleme: "Kendini gizle", "tray'ye geç", "tepsiye geç" dediğinizde JARVIS kapanmaz; pencere sistem tepsisine gizlenir, dinlemeye devam eder. "Kendini aç" veya "tepsiden aç" pencereyi geri getirir. Yanlışlıkla kapatma engellendi.
