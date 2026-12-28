@@ -1,3 +1,14 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.7]
+Efendim, bu güncellemede JARVIS'in günlük kullanımı ve ses deneyimi iyileştirildi:
+- Tepsiye gizleme: "Kendini gizle", "tray'ye geç", "tepsiye geç" dediğinizde JARVIS kapanmaz; pencere sistem tepsisine gizlenir, dinlemeye devam eder. "Kendini aç" veya "tepsiden aç" pencereyi geri getirir. Yanlışlıkla kapatma engellendi.
+- Güncelleme sorusu: "Güncelleme var mı?" sorulduğunda GitHub canlı kontrol edilir. Yeni sürüm varsa "Evet efendim, yeni güncelleme mevcut." denir ve HUD'da güncelleme penceresi açılır; changelog.txt veya Notepad açılmaz.
+- Tek cevap: Aynı komuta iki kez cevap verme ve "AI" + "JARVIS" çift etiketi düzeltildi; yanıtlar tek "JARVIS" etiketiyle görünür.
+- Ses kontrolü: "dur", "sus", "yeter", "stop" gibi sözler JARVIS'i anında susturur; kendi sesi echo olarak algılanmaz, araya girince ses kesilir.
+- Hızlı tıklama makrosu: "Şuraya hızlı tıkla" veya ekrandaki hedefi tarif ederek saniyede 20'ye kadar tıklama başlatılabilir. İkinci imleç hedefi gösterir; F8 veya "durdur" ile durur.
+- Klasör açma: "Games", "Games klasörü" gibi masaüstü/ana dizin klasörleri doğru açılır.
+- Pilot ve Vision otomatik açma: İlgili komutta "Pilot'u açayım mı?" diye ekstra sormaz; doğrudan başlar. Pilot Mode giriş alanlarına kullanıcı isteğiyle yazabilir.
+- Korunanlar: Gemini Live, NVIDIA NIM, Pilot Mode, Vision Mode, protokoller, araç paneli, dosya sürükle-bırak, yüz kilidi, Google Home, ajan görevleri, F7, kalıcı bellek, ayarlar.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.6]
 Efendim, bu güncellemede kurulum ve ayarlar JARVIS HUD temasıyla yenilendi:
 - Kurulum penceresi baştan yazıldı: Sürüklenebilir koyu başlık çubuğu, TR/EN düğmesi, 5 sekme (Gemini, NVIDIA NIM, Spotify, Google Home, Ayarlar), numaralı adım kartları, kaydırılabilir içerik ve her zaman görünen alt butonlar. Girişler, kayıtlar, kısayollar, otomatik başlatma ve sessiz güncelleme aynı çalışır.
