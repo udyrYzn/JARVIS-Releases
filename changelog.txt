@@ -1,3 +1,11 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.3.9]
+Efendim, bu güncellemede JARVIS komutları gizlice çalıştırıyor, kendi kendine teşhis koyuyor ve HUD'da komut akışını gösteriyor:
+- CMD/PowerShell düzeltildi: Tek satır, çok satırlı script, PowerShell cmdlet'leri ve CMD komutları artık doğru çalışıyor ve gerçek çıktıyı döndürüyor. Uzun süren komutlar için süre aşımı eklendi; yönetici hakkı isteyen komutlar UAC ile yükseltiliyor.
+- Komutlar varsayılan olarak gizli: JARVIS CMD ve PowerShell komutlarını arka planda çalıştırır, ekranınızda terminal penceresi açılmaz. "Adımlarını göster" gibi bir şey derseniz komutlar ve ilerleyişleri ekranda gösterilir.
+- Genel teşhis ajanı: JARVIS her sorunda kendi kendine teşhis koyar. Mavi ekran, çökme, sürücü, disk, ağ, güncelleme ve uygulama hatalarını yalnızca okuma komutlarıyla inceler, kısa ve profesyonel bir teşhis anlatır. Sistemin izni olmadan hiçbir şeyi değiştirmez; önerilen onarımı sen onaylayınca uygular.
+- Yeni "Shell Activity" paneli: Sol alttaki satellite radar ve Spotify panelleri kaldırıldı. Yerine gizli çalışan CMD/PowerShell komutları, kaynakları ve ilerleyişleri gösteren panel geldi. Spotify sesli kontrolü çalışmaya devam ediyor.
+- Korunanlar: Gemini Live, NVIDIA NIM, Pilot Mode, Vision Mode, protokoller, araç paneli, dosya sürükle-bırak, yüz kilidi, Google Home, ajan görevleri, F7, kalıcı bellek, ayarlar.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.8.1]
 Efendim, bu güncellemede dosya düzenleme ve yazılı komutlardaki sessiz hatalar düzeltildi:
 - Klasör/dosya düzenleme düzeltildi: "masaüstünü düzenle", "D diskini kategorilere ayır" gibi komutlar artık doğru klasörü buluyor. Önceden proje içindeki bir "desktop" klasörünü hedefleyebiliyordu. Kısayollar (.lnk, .url), desktop.ini, thumbs.db, gizli/sistem dosyaları ve kod projeleri korunuyor; hariç tutulan klasörlere dokunulmuyor. Kilitli dosya atlanıyor ve raporda gösteriliyor.
