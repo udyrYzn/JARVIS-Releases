@@ -1,7 +1,8 @@
 [SÜRÜM GÜNCELLEME NOTLARI - v1.4.0]
 Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler geliyor ve güvenlik katmanı güçleniyor:
+
+[YENİLİKLER]
 - Tam ekran HUD ve pencere kontrolleri
-- Açılış selamı kapatıldı
 - Yedekleme ve geri yükleme
 - Rutinler ve odak modu
 - Arka plan görevleri ve araştırma
@@ -11,7 +12,19 @@ Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler ge
 - Gelişmiş güvenlik ve otomatik geri dönüş
 - Güncelleme sonrası otomatik temizlik
 - Hava durumu desteği
-- Hata düzeltmeleri ve genel iyileştirmeler
+
+[DÜZELTİLENLER]
+- OpenCV 5 uyumu
+- Edge TTS 403 hatası
+- Ayar kaydetme sorunu
+- Odak modunun masaüstünü tam ekran sanması
+- Pencere aracı çakışması
+- Uygulama açarken gereksiz onay
+- WhatsApp yönlendirmesi
+- Açılış ses sırası
+
+[KALDIRILANLAR]
+- Açılışta otomatik "Günaydın" brifingi
 
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.9]
 Efendim, bu güncellemede JARVIS komutları gizlice çalıştırıyor, kendi kendine teşhis koyuyor ve HUD'da komut akışını gösteriyor:
