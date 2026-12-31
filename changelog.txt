@@ -1,3 +1,17 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.4.0]
+Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler geliyor ve güvenlik katmanı güçleniyor:
+- Tam ekran HUD ve manuel kontroller: JARVIS açılışta tam ekran başlar. Sağ üstteki Pencere, Tepsi ve Gizle düğmeleriyle normal pencereye geçebilir, tepsiye küçültebilir veya gizleyebilirsin. "Tam ekrandan çık", "pencereyi küçült" veya "exit fullscreen" de normal pencereye döndürür; "kendini aç" ve tepsi ikonu geri getirir. Açılışta otomatik "Günaydın" brifingi kapatıldı; JARVIS yalnızca "Jarvis Active Sir." der.
+- Yedekleme: Güvenli yedek ve tam yedek (API anahtarları, PIN/sırlar, bellek, rutinler, ayarlar) masaüstüne zip olarak alınır. Kurulum ekranına zip sürükleyerek geri yükleyebilirsin; işlem animasyonla gösterilir ve mevcut bilgilerle birleştirilir. Yedekteki API anahtarı öncelik kazanır, mevcut ekstra anahtarlar korunur.
+- Rutinler ve odak modu: Günlük, tek seferlik, aralıklı ve açılış rutinleri, sessiz saatler ve açılış brifingi (elle) eklendi. Tam ekran oyun veya görüşme sırasında JARVIS kendiliğinden konuşmaz.
+- Arka plan görevleri ve araştırma: Uzun araştırma ve görevler arka planda çalışır; görev paneli ve ajan dosyaları eklendi.
+- Pencere ve dosya araçları: İsimle pencere küçültme, büyütme, yaslama, monitöre taşıma ve uygulama sesi; uygulamaları gerçek adıyla açma; bilgisayarda ad ve içerikte (PDF dahil) yerel dosya arama.
+- Yeni HUD: Arc Core, halka göstergeler, WINDOWS paneli, Görünüm paneli, dock, mikrofon test göstergesi, bellek paneli, Shell Activity paneli, kilit ekranı ve modüler bileşenler.
+- Güvenlik ve güvenilirlik: HUD üzerinden gerçek onay, riskli işlemleri geri alma, içerik sınırı, Face Lock PIN ve DPAPI sır deposu, çökme günlüğü ve bekçi, güncellemede otomatik geri dönüş, API kullanım ve kota sayacı.
+- Ses: İsteğe bağlı uyandırma kelimesi motoru, Ctrl+Space bas-konuş ve yankı koruması eklendi.
+- Hava durumu: MET Norway kaynağı eklendi.
+- Düzeltmeler: opencv-python 5. nesil uyumu, edge-tts 403 hatası, atomik ayar yazma, odak modunun masaüstünü tam ekran sanması, pencere aracı ile pygetwindow çakışması, uygulama açmada gereksiz onay, WhatsApp için Velo yönlendirmesi.
+- Korunanlar: Gemini Live, NVIDIA NIM, Pilot Mode, Vision Mode, protokoller, araç paneli, dosya sürükle-bırak, yüz kilidi, Google Home, ajan görevleri, F7 kesme, kalıcı bellek, ayarlar, Shell Activity ve genel teşhis.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.3.9]
 Efendim, bu güncellemede JARVIS komutları gizlice çalıştırıyor, kendi kendine teşhis koyuyor ve HUD'da komut akışını gösteriyor:
 - CMD/PowerShell düzeltildi: Tek satır, çok satırlı script, PowerShell cmdlet'leri ve CMD komutları artık doğru çalışıyor ve gerçek çıktıyı döndürüyor. Uzun süren komutlar için süre aşımı eklendi; yönetici hakkı isteyen komutlar UAC ile yükseltiliyor.
