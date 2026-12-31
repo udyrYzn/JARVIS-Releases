@@ -14,6 +14,7 @@ Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler ge
 - Hava durumu desteği
 
 [DÜZELTİLENLER]
+- Konuşma altyazıları artık sesle eş zamanlı
 - OpenCV 5 uyumu
 - Edge TTS 403 hatası
 - Ayar kaydetme sorunu
