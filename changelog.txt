@@ -7,6 +7,7 @@ Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler ge
 - Pencere ve dosya araçları: İsimle pencere küçültme, büyütme, yaslama, monitöre taşıma ve uygulama sesi; uygulamaları gerçek adıyla açma; bilgisayarda ad ve içerikte (PDF dahil) yerel dosya arama.
 - Yeni HUD: Arc Core, halka göstergeler, WINDOWS paneli, Görünüm paneli, dock, mikrofon test göstergesi, bellek paneli, Shell Activity paneli, kilit ekranı ve modüler bileşenler.
 - Güvenlik ve güvenilirlik: HUD üzerinden gerçek onay, riskli işlemleri geri alma, içerik sınırı, Face Lock PIN ve DPAPI sır deposu, çökme günlüğü ve bekçi, güncellemede otomatik geri dönüş, API kullanım ve kota sayacı.
+- Güncelleme sonrası otomatik temizlik: Yeni sürüm başarıyla açıldığında eski yedek klasörleri ve indirilen eski setup dosyaları silinir; en yeni yedek geri dönüş için korunur.
 - Ses: İsteğe bağlı uyandırma kelimesi motoru, Ctrl+Space bas-konuş ve yankı koruması eklendi.
 - Hava durumu: MET Norway kaynağı eklendi.
 - Düzeltmeler: opencv-python 5. nesil uyumu, edge-tts 403 hatası, atomik ayar yazma, odak modunun masaüstünü tam ekran sanması, pencere aracı ile pygetwindow çakışması, uygulama açmada gereksiz onay, WhatsApp için Velo yönlendirmesi.
