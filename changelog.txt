@@ -1,3 +1,12 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.4.1]
+Efendim, bu güncellemede Pilot giriş, captcha ve tarayıcı konusunda güçlendi:
+- Pilot varsayılan tarayıcıyı kullanıyor; Epic Games işlerinde önce Epic Games Launcher, uygulama yoksa web sitesi açılıyor.
+- Platform bazlı giriş bilgileri şifreli saklanıyor. Bilgi eksikse JARVIS sesli soruyor; kullanıcı elle yazarsa gizlice yakalayıp platforma göre kaydediyor.
+- reCAPTCHA görünce JARVIS sesli uyarıyor ve kullanıcı çözene kadar bekliyor; sonra kaldığı yerden devam ediyor.
+- Doğum tarihi istenen yerlerde 01.01.2007 otomatik yazılıyor; bilinmiyorsa sesli sorulup hafızaya kaydediliyor.
+- Epic Games ücretsiz oyunları otomatik olarak kütüphaneye ekleniyor.
+- Pilot onay sormadan hedefe kadar devam ediyor.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.4.0]
 Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler geliyor ve güvenlik katmanı güçleniyor:
 
