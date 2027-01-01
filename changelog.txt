@@ -23,6 +23,7 @@ Efendim, bu güncellemede JARVIS tam ekran açılıyor, yedekleme ve rutinler ge
 - Uygulama açarken gereksiz onay
 - WhatsApp yönlendirmesi
 - Açılış ses sırası
+- Windows açılışında otomatik başlatma artık her durumda çalışıyor
 
 [KALDIRILANLAR]
 - Açılışta otomatik "Günaydın" brifingi
