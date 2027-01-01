@@ -1,3 +1,10 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.4.2]
+Efendim, bu güncellemede JARVIS bağlantı kopmalarına ve konuşma kesintilerine karşı güçlendi, önceki sohbetlerini hatırlıyor:
+- Bağlantı kopup yeniden bağlandığında sorulan soru artık cevapsız kalmıyor; JARVIS soruyu otomatik olarak tekrar gönderiyor.
+- Konuşurken sesin bir anda kesilip duraksaması düzeltildi. Ses çıkışında hata olsa bile JARVIS oturumu kapatmıyor; ses akışını yeniden açıp konuşmaya kaldığı yerden devam ediyor.
+- Açılışta önceki sohbetlerin son 6 mesajı hatırlanıyor; JARVIS kaldığınız yerden devam edebiliyor.
+- Güncelleme penceresi artık atlanan tüm sürümlerin yeniliklerini sırayla gösteriyor ve en son sürümü indiriyor.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.4.1]
 Efendim, bu güncellemede Pilot giriş, captcha ve tarayıcı konusunda güçlendi:
 - Pilot varsayılan tarayıcıyı kullanıyor; Epic Games işlerinde önce Epic Games Launcher, uygulama yoksa web sitesi açılıyor.
