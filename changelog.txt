@@ -1,3 +1,16 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.4.3.2]
+Efendim, bu güncellemede JARVIS daha hızlı açılıyor ve hafıza daha hızlı arıyor; birkaç yeni özellik de geldi:
+[YENİLİKLER]
+- CLI kodlama ajanı: python main.py --cli komutuyla terminalden kodlama ajanı çalışıyor; dosya okur, düzenler, komut çalıştırır ve test eder. Sesli coding_agent aracı da eklendi.
+- F11 tam ekran: F11 tuşu HUD'u tam ekran yapar, tekrar basınca eski hâline döner.
+- Tepside başlatma: Ayarlar (SETUP) panelinde "Windows açılışında tepside başlat" anahtarı eklendi. Açıksa JARVIS açılışta sistem tepsisine gizli başlar.
+- Kırmızı uyarı: Bağlantı uyarısı artık "Jarvis Active Sir." sesi bitene kadar ekranda kalıyor.
+[PERFORMANS]
+- Daha hızlı açılış: AI kütüphanesi ve ön ısıtma arka planda; çekirdek içe aktarma 5.75 sn'den 0.79 sn'ye indi. Açılış anonsu beklemesi 2.5 sn'den 0.3 sn'ye indi.
+- Daha hızlı hafıza: Vektör modeli bir kez yükleniyor, sorgular önbellekten geçiyor; sıcak hafıza araması ortalama 0.69 sn'den 0.08 sn'ye indi.
+- Ses önbelleği: "Jarvis Active Sir." gibi tekrar eden sesler önbellekten 0.01 sn'de çalıyor.
+- Daha az sabit bekleme: Pencere, Spotify, tarayıcı ve Pilot adımları durum yoklamasıyla ilerliyor; sabit beklemeler 110'dan 102'ye indi.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.4.3.1]
 Efendim, bu güncellemede kurulu olmayan uygulamalar için tarayıcı yedeği eklendi:
 - Instagram, TikTok, X (Twitter), Netflix, YouTube, Trendyol, ChatGPT gibi uygulamalar bu bilgisayarda kurulu değilse JARVIS artık sitesini varsayılan tarayıcıda açıyor. "Uygulama yok" deyip kalmıyor.
