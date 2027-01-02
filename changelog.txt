@@ -1,3 +1,26 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.4.3]
+Efendim, bu güncellemede güncelleme merkezi yenilendi, indirmeler hızlandı, ses deneyimi güçlendi ve aksanlı uyandırma kelimeleri eklendi:
+
+[YENİLİKLER]
+- Yenilenen güncelleme merkezi: Sürüm kartları, kategori rozetleri ve madde kartlarıyla yeni tasarım. "Yeniden başlat ve güncelle" ve "Sonra" seçenekleri sunuluyor. Pencere X ile kapansa bile indirme arka planda sürüyor.
+- Uygulama güncelleme: "WhatsApp'ı güncelle", "Chrome'u güncelle", "Spotify'ı güncelle" gibi komutlarla kurulu Windows uygulamaları winget üzerinden güncelleniyor. Bu bilgisayarda WhatsApp, Velo uygulamasına yönlendiriliyor.
+- Aksanlı uyandırma kelimeleri: sharvis, sharviz, sharves, sharvez, carvis, carviz, carves, garvis, garviz, jarves, çarvis, şarvis gibi yazımlar artık tanınıyor.
+- Güncelleme hazır sesli duyurusu: Güncelleme indirilip doğrulanınca JARVIS "Efendim, güncelleme hazır. Sistem yeniden başlatılıyor." diyor.
+- Boşta otomatik güncelleme: JARVIS boştayken (konuşmuyor, görev yok, Pilot yok, ekran kilidi yok) yeni sürümü kendisi indirip kuruyor.
+
+[PERFORMANS]
+- Hızlı ve kaldığı yerden devam eden indirme: Güncelleme 16 bağlantı ve 2 MB parçalarla indiriliyor; yarıda kesilirse kaldığı yerden sürüyor.
+- Daha hızlı ses tanıma: Konuşma tanıma 2.5 saniyede sonuç veriyor, "dur" komutunda erken çıkıyor.
+- Web aramada 429 kotası: Kota dolunca beklemeden yedek aramaya geçiliyor.
+
+[DÜZELTİLENLER]
+- Araya girme: JARVIS konuşurken kullanıcı konuşmaya başlayınca ses hemen duruyor ve kullanıcının söylediği her şey tek seferde işleniyor. Kullanıcı susana kadar yakalama kesilmiyor.
+- Kendi sesiyle boşuna duraklama bitti: JARVIS konuşurken mikrofondan gelen kendi sesini öğreniyor; yankı yüzünden sesi duraklamıyor ve boşuna tanıma çalıştırmıyor.
+- Arka plan sesiyle araç iptali bitti: Gürültü veya yankı, bekleyen aracı iptal etmiyor. Araç yalnız kullanıcı gerçekten konuşunca iptal ediliyor.
+- Araçlar arka planda çalışıyor: Uzun süren araçlar JARVIS'in konuşmasını ve dinlemesini kilitlemiyor. Kullanıcı konuşunca veya yazınca bekleyen araçlar iptal ediliyor.
+- Türkçe karakter desteği: Durdurma ve araya girme komutları Türkçe karakterli kelimeleri doğru tanıyor.
+- Kesinti kuralı: JARVIS konuşurken kullanıcı araya girince planı bırakıp kullanıcıyı dinliyor.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.4.2]
 Efendim, bu güncellemede JARVIS bağlantı kopmalarına ve konuşma kesintilerine karşı güçlendi, önceki sohbetlerini hatırlıyor:
 - Bağlantı kopup yeniden bağlandığında sorulan soru artık cevapsız kalmıyor; JARVIS soruyu otomatik olarak tekrar gönderiyor.
