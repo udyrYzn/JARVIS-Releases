@@ -1,3 +1,8 @@
+[SÜRÜM GÜNCELLEME NOTLARI - v1.4.3.1]
+Efendim, bu güncellemede kurulu olmayan uygulamalar için tarayıcı yedeği eklendi:
+- Instagram, TikTok, X (Twitter), Netflix, YouTube, Trendyol, ChatGPT gibi uygulamalar bu bilgisayarda kurulu değilse JARVIS artık sitesini varsayılan tarayıcıda açıyor. "Uygulama yok" deyip kalmıyor.
+- "Instagram'ı aç", "X'i aç" gibi ekli söylenişler de tanınıyor; cevap kısa: uygulama yok, site tarayıcıda açıldı.
+
 [SÜRÜM GÜNCELLEME NOTLARI - v1.4.3]
 Efendim, bu güncellemede güncelleme merkezi yenilendi, indirmeler hızlandı, ses deneyimi güçlendi ve aksanlı uyandırma kelimeleri eklendi:
 
